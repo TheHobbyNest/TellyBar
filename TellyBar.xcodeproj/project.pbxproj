@@ -1,0 +1,353 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C1C5416741C6989B7FA85C6 /* Windows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1019E225412CAA6B8CCB1E18 /* Windows.swift */; };
+		3521F2160E943997DAFA6C00 /* RemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2253B415BA70430CA0767FF8 /* RemoteView.swift */; };
+		4B31D29DD72CECF16FDE8407 /* TellyBarApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94DC3CB8AF348E9DAA1394BD /* TellyBarApplication.swift */; };
+		8FD1D21FB6A594291BD5E7E0 /* MediaLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE1E5F5908AE7F5153B360CF /* MediaLinks.swift */; };
+		9148520E5AEA822D6DCF5FAB /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C08B4AF43D3A414B6EE2A4 /* Storage.swift */; };
+		9F2B7DF7DAFA54B8A28A50C0 /* SSAP.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB5B37021293E677F3C4802 /* SSAP.swift */; };
+		BC299EF1AD7B4F42C84E5E27 /* RemoteModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F9085734DAE2DAF6FEEE6E /* RemoteModel.swift */; };
+		F70C4B3DD945F0BCBB7B3478 /* TellyBar.icns in Resources */ = {isa = PBXBuildFile; fileRef = A5876239CB69CBD225C1F3CB /* TellyBar.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1019E225412CAA6B8CCB1E18 /* Windows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Windows.swift; sourceTree = "<group>"; };
+		2253B415BA70430CA0767FF8 /* RemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteView.swift; sourceTree = "<group>"; };
+		22C08B4AF43D3A414B6EE2A4 /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		5946A537FC1D3208C6B576AA /* TellyBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TellyBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		94DC3CB8AF348E9DAA1394BD /* TellyBarApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TellyBarApplication.swift; sourceTree = "<group>"; };
+		A5876239CB69CBD225C1F3CB /* TellyBar.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = TellyBar.icns; sourceTree = "<group>"; };
+		CEB5B37021293E677F3C4802 /* SSAP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSAP.swift; sourceTree = "<group>"; };
+		D9F9085734DAE2DAF6FEEE6E /* RemoteModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteModel.swift; sourceTree = "<group>"; };
+		EE1E5F5908AE7F5153B360CF /* MediaLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaLinks.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0EC277A0819D175055E85017 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A5B1F756C12B3FA564AF1D12 /* Core */,
+				BC0E2470984625F726E47A7C /* UI */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		86ABC8596C60F21C79E3E7CB = {
+			isa = PBXGroup;
+			children = (
+				F628BBF0F86F9256081644F8 /* Assets */,
+				0EC277A0819D175055E85017 /* Sources */,
+				B1D61E6833E5D802EA4B5D53 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A5B1F756C12B3FA564AF1D12 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EE1E5F5908AE7F5153B360CF /* MediaLinks.swift */,
+				D9F9085734DAE2DAF6FEEE6E /* RemoteModel.swift */,
+				CEB5B37021293E677F3C4802 /* SSAP.swift */,
+				22C08B4AF43D3A414B6EE2A4 /* Storage.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B1D61E6833E5D802EA4B5D53 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5946A537FC1D3208C6B576AA /* TellyBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC0E2470984625F726E47A7C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				94DC3CB8AF348E9DAA1394BD /* TellyBarApplication.swift */,
+				2253B415BA70430CA0767FF8 /* RemoteView.swift */,
+				1019E225412CAA6B8CCB1E18 /* Windows.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F628BBF0F86F9256081644F8 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				A5876239CB69CBD225C1F3CB /* TellyBar.icns */,
+			);
+			name = Assets;
+			path = Assets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6C925F7FD7507E1C1254FB49 /* TellyBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 646381412355905F65AB7C62 /* Build configuration list for PBXNativeTarget "TellyBar" */;
+			buildPhases = (
+				E7F766B87558D5B107E8A9B8 /* Sources */,
+				B8B61460C83FA8A18B4231EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TellyBar;
+			packageProductDependencies = (
+			);
+			productName = TellyBar;
+			productReference = 5946A537FC1D3208C6B576AA /* TellyBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A9BEE821B0AC8DC9540440E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6C925F7FD7507E1C1254FB49 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = BA3B62C0EC7A56D8F5D18CC1 /* Build configuration list for PBXProject "TellyBar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 86ABC8596C60F21C79E3E7CB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B1D61E6833E5D802EA4B5D53 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6C925F7FD7507E1C1254FB49 /* TellyBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8B61460C83FA8A18B4231EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F70C4B3DD945F0BCBB7B3478 /* TellyBar.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E7F766B87558D5B107E8A9B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B31D29DD72CECF16FDE8407 /* TellyBarApplication.swift in Sources */,
+				8FD1D21FB6A594291BD5E7E0 /* MediaLinks.swift in Sources */,
+				BC299EF1AD7B4F42C84E5E27 /* RemoteModel.swift in Sources */,
+				3521F2160E943997DAFA6C00 /* RemoteView.swift in Sources */,
+				9F2B7DF7DAFA54B8A28A50C0 /* SSAP.swift in Sources */,
+				9148520E5AEA822D6DCF5FAB /* Storage.swift in Sources */,
+				0C1C5416741C6989B7FA85C6 /* Windows.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D01920E39887D5D0E3415CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1F6CD63ADC2531A1AE3C4DB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tellybar.hobbynest.com;
+				PRODUCT_NAME = TellyBar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8895B9D6285E4F8FA35F4EB9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tellybar.hobbynest.com;
+				PRODUCT_NAME = TellyBar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D0BD0AC256AC10D95803C3EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		646381412355905F65AB7C62 /* Build configuration list for PBXNativeTarget "TellyBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F6CD63ADC2531A1AE3C4DB4 /* Debug */,
+				8895B9D6285E4F8FA35F4EB9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BA3B62C0EC7A56D8F5D18CC1 /* Build configuration list for PBXProject "TellyBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0BD0AC256AC10D95803C3EF /* Debug */,
+				1D01920E39887D5D0E3415CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3A9BEE821B0AC8DC9540440E /* Project object */;
+}

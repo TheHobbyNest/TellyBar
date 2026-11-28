@@ -1,0 +1,23 @@
+name: TellyBar
+options:
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_HARDENED_RUNTIME: YES
+targets:
+  TellyBar:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+      - path: Assets/TellyBar.icns
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: tellybar.hobbynest.com
+        PRODUCT_NAME: TellyBar
