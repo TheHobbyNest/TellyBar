@@ -61,6 +61,10 @@ swift scripts/build-dmg.swift
 
 The default build uses an ad-hoc signature and produces a `-local.dmg` for local testing. For public distribution, set `DEVELOPER_ID_IDENTITY` to a Developer ID Application identity from your Keychain and set `NOTARY_PROFILE` to a profile created with `xcrun notarytool store-credentials`. Run the same command to sign, notarize, and staple the DMG. [Apple’s distribution instructions](https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution)
 
+## Support TellyBar
+
+If TellyBar makes your day a little easier, a coffee helps me maintain it and build more open-source tools. ❤️ [Support my work on Ko-fi](https://ko-fi.com/hobbynest)
+
 ## License
 
 TellyBar is licensed under the [Apache License, Version 2.0](LICENSE). Earlier attributions are in [NOTICE](NOTICE).

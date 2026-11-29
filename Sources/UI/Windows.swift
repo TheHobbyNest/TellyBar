@@ -356,6 +356,26 @@ struct AboutView: View {
       if let website = URL(string: "https://www.thehobbynest.com/") {
         Link("The Hobby Nest", destination: website).foregroundStyle(colors.accent)
       }
+
+      Rectangle().fill(colors.edge).frame(height: 1).padding(.vertical, 2)
+
+      VStack(alignment: .leading, spacing: 8) {
+        Text(
+          "If TellyBar makes your day a little easier, a coffee helps me keep it going and build more open-source tools."
+        )
+        .foregroundStyle(colors.secondary)
+        .lineSpacing(4)
+        .fixedSize(horizontal: false, vertical: true)
+        if let koFi = URL(string: "https://ko-fi.com/hobbynest") {
+          Link(destination: koFi) {
+            HStack(spacing: 6) {
+              Text("❤️").accessibilityHidden(true)
+              Text("Support my work on Ko-fi").fontWeight(.semibold)
+            }
+          }
+          .foregroundStyle(colors.accent)
+        }
+      }
     }
   }
 }
